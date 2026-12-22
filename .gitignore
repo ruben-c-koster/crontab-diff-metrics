@@ -1,0 +1,8 @@
+# ruben-c-koster/crontab-diff-metrics
+.DS_Store
+*.local
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
+*.swp
