@@ -1,0 +1,1 @@
+Compares saved crontab text using TOML settings and emits Prometheus counters. Output stays uncolored by default.
