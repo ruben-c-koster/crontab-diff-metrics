@@ -1,0 +1,5 @@
+# configured for crontab-diff-metrics (ruben-c-koster)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
